@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The 2nd International Seminar on Guidance and Counseling 2026 (INSIGC)</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Configuration for customized theme colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            500: '#0284c7',
+                            600: '#025a90',
+                            800: '#074873',
+                            900: '#0b3252',
+                            950: '#071d31',
+                        },
+                        accent: {
+                            gold: '#D4AF37',
+                            teal: '#0D9488',
+                            orange: '#F97316'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(7, 29, 49, 0.9) 0%, rgba(11, 50, 82, 0.92) 100%),
+                        url('https://lh3.googleusercontent.com/d/1o_gGh8TvDnShn9ZKhVQUZIxV7HGdQx49') no-repeat center center;
+            background-size: cover;
+            background-attachment: scroll;
+        }
+        
+        /* Language Toggling CSS Rules */
+        body:not(.lang-active-en) .lang-en {
+            display: none !important;
+        }
+        body.lang-active-en .lang-id {
+            display: none !important;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full z-50 glassmorphism border-b border-slate-200/50 shadow-sm transition-all duration-300" id="main-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logos: Removed ISFEC and kept only UAD -->
+                <div class="flex items-center space-x-3">
+                    <img src="https://lh3.googleusercontent.com/d/1bACryE-DIejguoEnAff3Ni98lQoUvzfS" alt="Logo UAD" class="h-11 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/100x100/071d31/ffffff?text=UAD'">
+                    <span class="font-heading font-extrabold text-brand-900 tracking-wider text-xl hidden xs:inline-block ml-1">INSIGC 2026</span>
+                </div>
+
+                <!-- Desktop Menu with Language Switcher -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#about" class="text-slate-600 hover:text-brand-500 font-medium transition duration-200">
+                        <span class="lang-id">Tentang</span>
+                        <span class="lang-en">About</span>
+                    </a>
+                    <a href="#speakers" class="text-slate-600 hover:text-brand-500 font-medium transition duration-200">
+                        <span class="lang-id">Narasumber</span>
+                        <span class="lang-en">Speakers</span>
+                    </a>
+                    <a href="#schedule" class="text-slate-600 hover:text-brand-500 font-medium transition duration-200">
+                        <span class="lang-id">Pelaksanaan</span>
+                        <span class="lang-en">Venue</span>
+                    </a>
+                    <a href="#publication" class="text-slate-600 hover:text-brand-500 font-medium transition duration-200">
+                        <span class="lang-id">Publikasi</span>
+                        <span class="lang-en">Publication</span>
+                    </a>
+                    <a href="#pricing" class="text-slate-600 hover:text-brand-500 font-medium transition duration-200">
+                        <span class="lang-id">Biaya</span>
+                        <span class="lang-en">Fees</span>
+                    </a>
+
+                    <!-- Language Switcher Pill for Desktop -->
+                    <div class="flex items-center space-x-0.5 bg-slate-200/60 p-1 rounded-full border border-slate-300/30">
+                        <button onclick="setLanguage('id')" id="lang-id-btn" class="px-3 py-1.5 text-[11px] font-bold rounded-full transition duration-150 bg-brand-500 text-white shadow-sm">
+                            ID
+                        </button>
+                        <button onclick="setLanguage('en')" id="lang-en-btn" class="px-3 py-1.5 text-[11px] font-bold rounded-full transition duration-150 text-slate-600 hover:text-brand-500">
+                            EN
+                        </button>
+                    </div>
+
+                    <a href="https://bit.ly/seminarinsigc2026" target="_blank" class="bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-full font-semibold shadow-md shadow-brand-500/20 transform hover:-translate-y-0.5 transition duration-200 text-sm">
+                        <span class="lang-id">Daftar Sekarang</span>
+                        <span class="lang-en">Register Now</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center space-x-3">
+                    <!-- Language Switcher Pill for Mobile Quick Access -->
+                    <div class="flex items-center space-x-0.5 bg-slate-200/60 p-0.5 rounded-full border border-slate-300/30">
+                        <button onclick="setLanguage('id')" id="lang-id-btn-mob" class="px-2 py-1 text-[10px] font-bold rounded-full transition duration-150 bg-brand-500 text-white">
+                            ID
+                        </button>
+                        <button onclick="setLanguage('en')" id="lang-en-btn-mob" class="px-2 py-1 text-[10px] font-bold rounded-full transition duration-150 text-slate-600 hover:text-brand-500">
+                            EN
+                        </button>
+                    </div>
+                    
+                    <button id="mobile-menu-btn" class="text-slate-700 hover:text-brand-500 focus:outline-none p-2 rounded-lg" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div class="hidden md:hidden bg-white border-b border-slate-200" id="mobile-menu">
+            <div class="px-4 pt-2 pb-6 space-y-3 shadow-inner">
+                <a href="#about" class="block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 font-medium">
+                    <span class="lang-id">Tentang Seminar</span>
+                    <span class="lang-en">About Seminar</span>
+                </a>
+                <a href="#speakers" class="block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 font-medium">
+                    <span class="lang-id">Narasumber</span>
+                    <span class="lang-en">Speakers</span>
+                </a>
+                <a href="#schedule" class="block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 font-medium">
+                    <span class="lang-id">Pelaksanaan</span>
+                    <span class="lang-en">Venue Details</span>
+                </a>
+                <a href="#publication" class="block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 font-medium">
+                    <span class="lang-id">Publikasi & Template</span>
+                    <span class="lang-en">Publication & Template</span>
+                </a>
+                <a href="#pricing" class="block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 font-medium">
+                    <span class="lang-id">Biaya & Informasi</span>
+                    <span class="lang-en">Fees & Contact</span>
+                </a>
+                <div class="pt-2">
+                    <a href="https://bit.ly/seminarinsigc2026" target="_blank" class="block w-full text-center bg-brand-500 text-white py-3 rounded-xl font-bold shadow-md">
+                        <span class="lang-id">Daftar Sekarang</span>
+                        <span class="lang-en">Register Now</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero & Countdown Section -->
+    <section class="hero-gradient pt-32 pb-20 md:pt-40 md:pb-32 text-white relative overflow-hidden" id="about">
+        <!-- Abstract Background Shapes -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-10 left-10 w-72 h-72 rounded-full bg-white filter blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 rounded-full bg-emerald-300 filter blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Texts -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide uppercase">
+                        <i class="fa-solid fa-earth-americas animate-spin-slow mr-1"></i> International Seminar
+                    </div>
+                    
+                    <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+                        The 2nd International Seminar on Guidance and Counseling 2026
+                    </h1>
+                    
+                    <div class="p-1 bg-gradient-to-r from-teal-500 via-brand-500 to-amber-500 rounded-2xl shadow-xl">
+                        <div class="bg-brand-950 p-5 rounded-[14px]">
+                            <p class="text-slate-400 text-xs uppercase tracking-widest font-semibold">
+                                <span class="lang-id">TEMA UTAMA</span>
+                                <span class="lang-en">MAIN THEME</span>
+                            </p>
+                            <h2 class="text-xl sm:text-2xl font-bold text-accent-gold font-heading mt-1">
+                                “Future Education and Counseling”
+                            </h2>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        <span class="lang-id">Menjelajahi paradigma baru, inovasi teknologi, serta metode konseling transformatif untuk mempersiapkan ekosistem pendidikan masa depan yang inklusif dan adaptif.</span>
+                        <span class="lang-en">Exploring new paradigms, technological innovations, and transformative counseling methods to prepare an inclusive and adaptive future educational ecosystem.</span>
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="https://bit.ly/seminarinsigc2026" target="_blank" class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-gradient-to-r from-brand-500 to-teal-500 hover:from-brand-600 hover:to-teal-600 text-white font-bold text-lg shadow-lg shadow-brand-500/25 transform hover:-translate-y-1 transition duration-200">
+                            <i class="fa-solid fa-file-pen mr-2"></i>
+                            <span class="lang-id">Daftar & Kirim Paper</span>
+                            <span class="lang-en">Register & Submit Paper</span>
+                        </a>
+                        <a href="https://bit.ly/papertemplate2026" target="_blank" class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-lg backdrop-blur-sm transform hover:-translate-y-1 transition duration-200">
+                            <i class="fa-solid fa-file-word mr-2 text-blue-400"></i>
+                            <span class="lang-id">Unduh Template Paper</span>
+                            <span class="lang-en">Download Paper Template</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Countdown and Brief Deadline Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <!-- Badge -->
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-rose-500 text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-widest shadow-md">
+                            <span class="lang-id">Batas Akhir Pendaftaran & Paper</span>
+                            <span class="lang-en">Registration & Paper Deadline</span>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <p class="text-sm text-slate-300">
+                                <span class="lang-id">Countdown Penutupan:</span>
+                                <span class="lang-en">Closing Countdown:</span>
+                            </p>
+                            <p class="text-xl font-bold text-emerald-400 mt-1">
+                                <span class="lang-id">31 Juli 2026</span>
+                                <span class="lang-en">July 31, 2026</span>
+                            </p>
+                        </div>
+
+                        <!-- Timer Grid -->
+                        <div class="grid grid-cols-4 gap-2 sm:gap-4 my-6 text-center" id="countdown-timer">
+                            <div class="bg-brand-950/80 p-3 rounded-xl border border-white/10">
+                                <span class="block text-2xl sm:text-3xl font-extrabold text-white" id="days">00</span>
+                                <span class="text-[10px] sm:text-xs text-slate-400 font-medium uppercase tracking-wider">
+                                    <span class="lang-id">Hari</span>
+                                    <span class="lang-en">Days</span>
+                                </span>
+                            </div>
+                            <div class="bg-brand-950/80 p-3 rounded-xl border border-white/10">
+                                <span class="block text-2xl sm:text-3xl font-extrabold text-white" id="hours">00</span>
+                                <span class="text-[10px] sm:text-xs text-slate-400 font-medium uppercase tracking-wider">
+                                    <span class="lang-id">Jam</span>
+                                    <span class="lang-en">Hours</span>
+                                </span>
+                            </div>
+                            <div class="bg-brand-950/80 p-3 rounded-xl border border-white/10">
+                                <span class="block text-2xl sm:text-3xl font-extrabold text-white" id="minutes">00</span>
+                                <span class="text-[10px] sm:text-xs text-slate-400 font-medium uppercase tracking-wider">
+                                    <span class="lang-id">Menit</span>
+                                    <span class="lang-en">Mins</span>
+                                </span>
+                            </div>
+                            <div class="bg-brand-950/80 p-3 rounded-xl border border-white/10">
+                                <span class="block text-2xl sm:text-3xl font-extrabold text-white" id="seconds">00</span>
+                                <span class="text-[10px] sm:text-xs text-slate-400 font-medium uppercase tracking-wider">
+                                    <span class="lang-id">Detik</span>
+                                    <span class="lang-en">Secs</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="border-t border-white/10 pt-4 space-y-3">
+                            <div class="flex items-start space-x-3 text-sm">
+                                <div class="bg-emerald-500/20 p-2 rounded-lg text-emerald-400 shrink-0">
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white">
+                                        <span class="lang-id">Hari Pelaksanaan Seminar</span>
+                                        <span class="lang-en">Seminar Event Day</span>
+                                    </p>
+                                    <p class="text-slate-300 text-xs">
+                                        <span class="lang-id">6 Agustus 2026 (Blended)</span>
+                                        <span class="lang-en">August 6, 2026 (Blended)</span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3 text-sm">
+                                <div class="bg-amber-500/20 p-2 rounded-lg text-accent-gold shrink-0">
+                                    <i class="fa-solid fa-book-open"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white">
+                                        <span class="lang-id">Publikasi Prosiding</span>
+                                        <span class="lang-en">Proceeding Publication</span>
+                                    </p>
+                                    <p class="text-slate-300 text-xs">
+                                        <span class="lang-id">Seminar Bimbingan dan Konseling UAD</span>
+                                        <span class="lang-en">Guidance and Counseling Seminar of UAD</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Showcase -->
+    <section class="py-20 bg-white" id="speakers">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-500 font-bold text-sm uppercase tracking-wider px-3 py-1 bg-brand-50 rounded-full">
+                    <span class="lang-id">Para Pakar</span>
+                    <span class="lang-en">Key Experts</span>
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+                    <span class="lang-id">Narasumber Utama</span>
+                    <span class="lang-en">Keynote & Guest Speakers</span>
+                </h2>
+                <div class="h-1 w-20 bg-brand-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-500 mt-4 text-base sm:text-lg">
+                    <span class="lang-id">Menghadirkan pembicara terkemuka dari kementerian, universitas dalam negeri, dan mitra akademisi global terbaik.</span>
+                    <span class="lang-en">Presenting prominent speakers from ministries, national universities, and distinguished global academic partners.</span>
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+                
+                <!-- Speaker 1 -->
+                <div class="group bg-slate-50 border border-slate-200/60 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <!-- Header Background with profile photo -->
+                        <div class="relative h-64 bg-slate-900 flex items-center justify-center overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-brand-900 opacity-80 z-10"></div>
+                            <!-- Live photo with dynamic fallback -->
+                            <img src="https://lh3.googleusercontent.com/d/1II6BDUvQHc5dT2-xui7nqhJbaVwOe_s9" alt="Arif Jamali, S.Pd., M.Pd." class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/400x500/071d31/ffffff?text=Arif+Jamali'">
+                            
+                            <div class="relative z-20 text-center px-4 pt-10">
+                                <span class="bg-accent-gold/20 text-accent-gold border border-accent-gold/30 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">Keynote Speaker</span>
+                                <h3 class="font-heading font-extrabold text-white text-lg mt-3 leading-tight">Arif Jamali, S.Pd., M.Pd.</h3>
+                                <p class="text-emerald-400 font-medium text-xs mt-1">
+                                    <span class="lang-id">Kementerian Pendidikan Dasar dan Menengah RI</span>
+                                    <span class="lang-en">Ministry of Primary and Secondary Education of RI</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Details Body -->
+                        <div class="p-6">
+                            <div class="flex items-center space-x-2 text-xs text-brand-500 font-semibold mb-2">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <span>
+                                    <span class="lang-id">Jabatan Resmi</span>
+                                    <span class="lang-en">Official Role</span>
+                                </span>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed font-medium">
+                                <span class="lang-id">Direktur Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Khusus, Kementerian Pendidikan Dasar dan Menengah Republik Indonesia</span>
+                                <span class="lang-en">Director General of Early Childhood Education, Primary Education, and Special Education, Ministry of Primary and Secondary Education of the Republic of Indonesia</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 bg-white/50 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-medium"><i class="fa-solid fa-map-pin text-rose-500 mr-1"></i> Jakarta, Indonesia</span>
+                        <span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded font-bold uppercase tracking-wider text-[10px]">
+                            <span class="lang-id">Pemerintah</span>
+                            <span class="lang-en">Government</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Speaker 2 -->
+                <div class="group bg-slate-50 border border-slate-200/60 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-64 bg-slate-900 flex items-center justify-center overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-brand-900 opacity-80 z-10"></div>
+                            <img src="https://lh3.googleusercontent.com/d/1pmGgq5O1n6uVEzer-NHR1NnV9VxjHyb8" alt="Dr. Asaduzzaman Khan" class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/400x500/071d31/ffffff?text=Dr.+Asaduzzaman+Khan'">
+                            
+                            <div class="relative z-20 text-center px-4 pt-10">
+                                <span class="bg-brand-500/20 text-blue-300 border border-brand-500/30 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">International Speaker</span>
+                                <h3 class="font-heading font-extrabold text-white text-lg mt-3 leading-tight">Dr. Asaduzzaman Khan</h3>
+                                <p class="text-emerald-400 font-medium text-xs mt-1">The University of Queensland</p>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center space-x-2 text-xs text-brand-500 font-semibold mb-2">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <span>
+                                    <span class="lang-id">Jabatan Akademis</span>
+                                    <span class="lang-en">Academic Role</span>
+                                </span>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed font-medium">
+                                <span class="lang-id">Associate Professor, School of Education, The University of Queensland, Australia. Pakar penelitian dan metodologi pengajaran global.</span>
+                                <span class="lang-en">Associate Professor, School of Education, The University of Queensland, Australia. Renowned researcher in global education and methodologies.</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 bg-white/50 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-medium"><i class="fa-solid fa-map-pin text-rose-500 mr-1"></i> Queensland, Australia</span>
+                        <span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded font-bold uppercase tracking-wider text-[10px]">
+                            <span class="lang-id">Akademisi</span>
+                            <span class="lang-en">Academia</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Speaker 3 -->
+                <div class="group bg-slate-50 border border-slate-200/60 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-64 bg-slate-900 flex items-center justify-center overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-brand-900 opacity-80 z-10"></div>
+                            <img src="https://lh3.googleusercontent.com/d/1semimeLJZR2thMcsVTbqXOKtvUrXFSLz" alt="Dr. Irvan Budhi Handaka, S.Pd., M.Pd." class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/400x500/071d31/ffffff?text=Dr.+Irvan+Budhi'">
+                            
+                            <div class="relative z-20 text-center px-4 pt-10">
+                                <span class="bg-brand-500/20 text-blue-300 border border-brand-500/30 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">Host Speaker</span>
+                                <h3 class="font-heading font-extrabold text-white text-lg mt-3 leading-tight">Dr. Irvan Budhi Handaka, S.Pd., M.Pd.</h3>
+                                <p class="text-emerald-400 font-medium text-xs mt-1">Universitas Ahmad Dahlan</p>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center space-x-2 text-xs text-brand-500 font-semibold mb-2">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <span>
+                                    <span class="lang-id">Jabatan Akademis</span>
+                                    <span class="lang-en">Academic Role</span>
+                                </span>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed font-medium">
+                                <span class="lang-id">Associate Professor, Universitas Ahmad Dahlan, Indonesia. Memiliki kompetensi mendalam di bidang inovasi Bimbingan dan Konseling.</span>
+                                <span class="lang-en">Associate Professor, Universitas Ahmad Dahlan, Indonesia. Deep expertise in counseling and guidance technological innovations.</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 bg-white/50 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-medium"><i class="fa-solid fa-map-pin text-rose-500 mr-1"></i> Yogyakarta, Indonesia</span>
+                        <span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded font-bold uppercase tracking-wider text-[10px]">
+                            <span class="lang-id">Akademisi</span>
+                            <span class="lang-en">Academia</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Speaker 4 -->
+                <div class="group bg-slate-50 border border-slate-200/60 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-64 bg-slate-900 flex items-center justify-center overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-brand-900 opacity-80 z-10"></div>
+                            <img src="https://pureportal.coventry.ac.uk/files-asset/78141421/COV-IHW-5340.jpg/" alt="Dr. Grace Carter" class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/400x500/071d31/ffffff?text=Dr.+Grace+Carter'">
+                            
+                            <div class="relative z-20 text-center px-4 pt-10">
+                                <span class="bg-brand-500/20 text-blue-300 border border-brand-500/30 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">International Speaker</span>
+                                <h3 class="font-heading font-extrabold text-white text-lg mt-3 leading-tight">Dr. Grace Carter</h3>
+                                <p class="text-emerald-400 font-medium text-xs mt-1">Coventry University</p>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center space-x-2 text-xs text-brand-500 font-semibold mb-2">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <span>
+                                    <span class="lang-id">Jabatan Akademis</span>
+                                    <span class="lang-en">Academic Role</span>
+                                </span>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed font-medium">
+                                <span class="lang-id">Assistant Professor, Coventry University, United Kingdom. Terfokus pada metodologi konseling global modern dan perkembangan anak.</span>
+                                <span class="lang-en">Assistant Professor, Coventry University, United Kingdom. Focused on modern global counseling methods and childhood development.</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 bg-white/50 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-medium"><i class="fa-solid fa-map-pin text-rose-500 mr-1"></i> Coventry, United Kingdom</span>
+                        <span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded font-bold uppercase tracking-wider text-[10px]">
+                            <span class="lang-id">Akademisi</span>
+                            <span class="lang-en">Academia</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Speaker 5 -->
+                <div class="group bg-slate-50 border border-slate-200/60 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between md:col-span-2 lg:col-span-1 max-w-md mx-auto w-full">
+                    <div>
+                        <div class="relative h-64 bg-slate-900 flex items-center justify-center overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-brand-900 opacity-80 z-10"></div>
+                            <img src="https://lh3.googleusercontent.com/d/13_o1-Lh_0K04ZOgoA9mmg6b9XXWV93wZ" alt="Ajuzie Cosmas Obinna, Ph.D." class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/400x500/071d31/ffffff?text=Ajuzie+Cosmas'">
+                            
+                            <div class="relative z-20 text-center px-4 pt-10">
+                                <span class="bg-brand-500/20 text-blue-300 border border-brand-500/30 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">International Speaker</span>
+                                <h3 class="font-heading font-extrabold text-white text-lg mt-3 leading-tight">Ajuzie Cosmas Obinna, Ph.D.</h3>
+                                <p class="text-emerald-400 font-medium text-xs mt-1">Michael Okpara University of Agriculture</p>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center space-x-2 text-xs text-brand-500 font-semibold mb-2">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <span>
+                                    <span class="lang-id">Jabatan Akademis</span>
+                                    <span class="lang-en">Academic Role</span>
+                                </span>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed font-medium">
+                                <span class="lang-id">Lecturer di Michael Okpara University of Agriculture, Nigeria. Aktif melakukan riset tentang pengajaran inklusif dan integrasi konseling modern.</span>
+                                <span class="lang-en">Lecturer at Michael Okpara University of Agriculture, Nigeria. Prominently researching inclusive education and modern counseling integration.</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 bg-white/50 flex items-center justify-between text-xs text-slate-400">
+                        <span class="font-medium"><i class="fa-solid fa-map-pin text-rose-500 mr-1"></i> Abia State, Nigeria</span>
+                        <span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded font-bold uppercase tracking-wider text-[10px]">
+                            <span class="lang-id">Dosen</span>
+                            <span class="lang-en">Lecturer</span>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Details (Blended Seminar Info) -->
+    <section class="py-20 bg-slate-50 border-t border-b border-slate-200/50" id="schedule">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Left side: Map and execution summary -->
+                <div class="space-y-6">
+                    <span class="text-accent-teal font-bold text-sm uppercase tracking-wider px-3 py-1 bg-teal-50 rounded-full">
+                        <span class="lang-id">Detail Pelaksanaan</span>
+                        <span class="lang-en">Event Details</span>
+                    </span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        <span class="lang-id">Seminar Berformat Blended (Luring & Daring)</span>
+                        <span class="lang-en">Blended Format Seminar (Onsite & Online)</span>
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        <span class="lang-id">Kami mengundang para akademisi dan mahasiswa untuk hadir secara langsung di kampus Universitas Ahmad Dahlan atau bergabung secara virtual melalui Zoom Meeting dari mana saja secara interaktif.</span>
+                        <span class="lang-en">We invite academics and students to attend in person at the Universitas Ahmad Dahlan campus or join virtually via an interactive Zoom Meeting from anywhere in the world.</span>
+                    </p>
+
+                    <!-- Info blocks -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/60 shadow-sm">
+                            <div class="text-brand-500 text-2xl mb-2"><i class="fa-solid fa-calendar"></i></div>
+                            <p class="text-xs text-slate-400 uppercase font-semibold">
+                                <span class="lang-id">TANGGAL</span>
+                                <span class="lang-en">DATE</span>
+                            </p>
+                            <p class="font-bold text-slate-800 text-base mt-1">
+                                <span class="lang-id">6 Agustus 2026</span>
+                                <span class="lang-en">August 6, 2026</span>
+                            </p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/60 shadow-sm">
+                            <div class="text-brand-500 text-2xl mb-2"><i class="fa-solid fa-clock"></i></div>
+                            <p class="text-xs text-slate-400 uppercase font-semibold">
+                                <span class="lang-id">WAKTU (WIB)</span>
+                                <span class="lang-en">TIME (WIB / UTC+7)</span>
+                            </p>
+                            <p class="font-bold text-slate-800 text-base mt-1">07.00 - 13.00 WIB</p>
+                        </div>
+                    </div>
+
+                    <!-- Blended details -->
+                    <div class="bg-brand-900 text-white rounded-2xl p-6 shadow-xl space-y-4">
+                        <p class="font-heading font-bold text-lg text-accent-gold">
+                            <i class="fa-solid fa-users-viewfinder mr-2"></i>
+                            <span class="lang-id">Ketentuan Kehadiran Peserta:</span>
+                            <span class="lang-en">Attendance Guidelines:</span>
+                        </p>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-start space-x-3">
+                                <div class="bg-white/10 p-2 rounded-lg text-emerald-300 shrink-0"><i class="fa-solid fa-school"></i></div>
+                                <div>
+                                    <span class="font-bold block text-white">
+                                        <span class="lang-id">Sivitas Akademika UAD (LURING)</span>
+                                        <span class="lang-en">UAD Academic Community (ONSITE)</span>
+                                    </span>
+                                    <span class="text-slate-300 text-xs sm:text-sm">
+                                        <span class="lang-id">Dilaksanakan di <strong>Amphitarium Kampus Utama UAD</strong></span>
+                                        <span class="lang-en">Held live at the <strong>UAD Main Campus Amphitarium</strong></span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="bg-white/10 p-2 rounded-lg text-blue-300 shrink-0"><i class="fa-solid fa-video"></i></div>
+                                <div>
+                                    <span class="font-bold block text-white">
+                                        <span class="lang-id">Peserta Non-UAD (DARING)</span>
+                                        <span class="lang-en">Non-UAD Participants (ONLINE)</span>
+                                    </span>
+                                    <span class="text-slate-300 text-xs sm:text-sm">
+                                        <span class="lang-id">Bergabung melalui tautan eksklusif <strong>Zoom Meeting</strong></span>
+                                        <span class="lang-en">Join via an exclusive <strong>Zoom Meeting</strong> link</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right side: Visual and Location details mockup -->
+                <div class="relative">
+                    <div class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-brand-500 to-teal-500 opacity-25 blur-lg"></div>
+                    <div class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="h-12 w-12 rounded-full bg-brand-50 flex items-center justify-center text-brand-500">
+                                <i class="fa-solid fa-map-location-dot text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-extrabold text-slate-900 text-lg">Universitas Ahmad Dahlan</h4>
+                                <p class="text-slate-500 text-sm">Kampus Utama, Yogyakarta, Indonesia</p>
+                            </div>
+                        </div>
+
+                        <!-- Illustrated Map representation -->
+                        <div class="rounded-2xl overflow-hidden relative h-52 bg-slate-100 border border-slate-200">
+                            <iframe 
+                                class="w-full h-full grayscale hover:grayscale-0 transition-all duration-300"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.7565389445107!2d110.38136367500518!3d-7.81559989220468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a579624b4f5ab%3A0x8265008518e1d5eb!2sAmphitarium%20UAD!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+
+                        <!-- Date highlight badge -->
+                        <div class="p-4 bg-amber-500/10 border border-amber-500/20 rounded-xl flex items-center space-x-3">
+                            <span class="text-accent-gold text-xl"><i class="fa-solid fa-circle-exclamation animate-pulse"></i></span>
+                            <p class="text-slate-700 text-xs sm:text-sm font-medium">
+                                <span class="lang-id">Peserta luring wajib menaati protokol dan hadir tepat waktu sebelum registrasi ditutup pukul 07.15 WIB.</span>
+                                <span class="lang-en">Onsite participants are requested to respect protocols and arrive on time before registration closes at 07:15 AM WIB.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications & Call for Papers Section -->
+    <section class="py-20 bg-white" id="publication">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-500 font-bold text-sm uppercase tracking-wider px-3 py-1 bg-brand-50 rounded-full">Call for Papers</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+                    <span class="lang-id">Peluang Publikasi Ilmiah</span>
+                    <span class="lang-en">Scientific Publication Outlets</span>
+                </h2>
+                <div class="h-1 w-20 bg-brand-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-500 mt-4 text-base sm:text-lg">
+                    <span class="lang-id">Tulis riset terbaik Anda mengenai inovasi bimbingan, konseling, serta masa depan pendidikan untuk diterbitkan di prosiding resmi seminar.</span>
+                    <span class="lang-en">Author your best studies in guidance, counseling, and future education systems to be indexed in our official proceedings.</span>
+                </p>
+            </div>
+
+            <!-- Box Cards: Paper Submission Flow -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Publication media details -->
+                <div class="lg:col-span-7 bg-gradient-to-br from-brand-950 to-slate-900 text-white rounded-3xl p-8 shadow-lg flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-3">
+                            <span class="h-10 w-10 bg-emerald-500/20 text-emerald-400 rounded-lg flex items-center justify-center text-lg"><i class="fa-solid fa-book"></i></span>
+                            <h3 class="font-heading font-bold text-xl">
+                                <span class="lang-id">Prosiding Seminar Bimbingan & Konseling</span>
+                                <span class="lang-en">Guidance & Counseling Seminar Proceedings</span>
+                            </h3>
+                        </div>
+                        
+                        <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                            <span class="lang-id">Seluruh artikel ilmiah yang lolos peninjauan (*peer-reviewed*) akan diterbitkan di:</span>
+                            <span class="lang-en">All scientific manuscripts that pass peer review will be officially published in:</span>
+                        </p>
+
+                        <div class="p-5 bg-white/5 border border-white/10 rounded-2xl space-y-2">
+                            <span class="text-accent-gold text-xs uppercase tracking-wider font-extrabold block">
+                                <span class="lang-id">Media Publikasi Resmi</span>
+                                <span class="lang-en">Official Publishing Medium</span>
+                            </span>
+                            <p class="font-heading font-extrabold text-base sm:text-lg text-white">
+                                <span class="lang-id">Prosiding Seminar Bimbingan dan Konseling Universitas Ahmad Dahlan</span>
+                                <span class="lang-en">Proceeding of Guidance and Counseling Seminar, Universitas Ahmad Dahlan</span>
+                            </p>
+                            <p class="text-slate-400 text-xs">
+                                <span class="lang-id">Terindeks nasional dengan format sitasi internasional standar dan akses terbuka (Open Access).</span>
+                                <span class="lang-en">Nationally indexed with standardized international citation formatting and Open Access availability.</span>
+                            </p>
+                        </div>
+
+                        <!-- Requirements -->
+                        <div class="space-y-3 pt-2">
+                            <p class="text-slate-300 text-sm font-semibold">
+                                <span class="lang-id">Ketentuan Pengumpulan:</span>
+                                <span class="lang-en">Submission Criteria:</span>
+                            </p>
+                            <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+                                <li class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-circle-check text-teal-400"></i>
+                                    <span>
+                                        <span class="lang-id">Wajib menggunakan template paper yang disediakan.</span>
+                                        <span class="lang-en">Must strictly utilize the official Word template provided.</span>
+                                    </span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-circle-check text-teal-400"></i>
+                                    <span>
+                                        <span class="lang-id">Maksimal pengumpulan draf lengkap pada 31 Juli 2026.</span>
+                                        <span class="lang-en">Full paper submission closes sharply on July 31, 2026.</span>
+                                    </span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-circle-check text-teal-400"></i>
+                                    <span>
+                                        <span class="lang-id">Konten paper orisinal dan bebas plagiarisme.</span>
+                                        <span class="lang-en">Original paper content with strict zero-plagiarism policies.</span>
+                                    </span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-4">
+                        <a href="https://bit.ly/papertemplate2026" target="_blank" class="flex-1 inline-flex items-center justify-center px-6 py-3.5 bg-accent-gold hover:bg-yellow-600 text-brand-950 font-bold rounded-xl shadow-md transition duration-200">
+                            <i class="fa-solid fa-download mr-2"></i>
+                            <span class="lang-id">Download Template (.doc)</span>
+                            <span class="lang-en">Download Template (.doc)</span>
+                        </a>
+                        <a href="https://bit.ly/seminarinsigc2026" target="_blank" class="flex-1 inline-flex items-center justify-center px-6 py-3.5 bg-teal-500 hover:bg-teal-600 text-white font-bold rounded-xl shadow-md transition duration-200">
+                            <i class="fa-solid fa-cloud-arrow-up mr-2"></i>
+                            <span class="lang-id">Submit Paper Sekarang</span>
+                            <span class="lang-en">Submit Paper Now</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Registration Deadline Timeline -->
+                <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-3xl p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-heading font-extrabold text-slate-900 text-xl mb-6">
+                            <span class="lang-id">Alur & Tanggal Penting</span>
+                            <span class="lang-en">Timeline & Steps</span>
+                        </h3>
+                        
+                        <!-- Timeline items -->
+                        <div class="space-y-6 relative border-l-2 border-brand-100 pl-4 ml-2">
+                            
+                            <!-- Steps 1 -->
+                            <div class="relative">
+                                <div class="absolute -left-[23px] top-1.5 h-3.5 w-3.5 rounded-full bg-brand-500 border-4 border-white"></div>
+                                <p class="text-xs text-slate-400 font-bold">
+                                    <span class="lang-id">LANGKAH 1</span>
+                                    <span class="lang-en">STEP 1</span>
+                                </p>
+                                <h4 class="font-bold text-slate-800 text-sm sm:text-base mt-0.5">
+                                    <span class="lang-id">Unduh Template Paper</span>
+                                    <span class="lang-en">Download Paper Template</span>
+                                </h4>
+                                <p class="text-slate-500 text-xs mt-1">
+                                    <span class="lang-id">Dapatkan berkas format dokumen (.doc) resmi melalui tombol unduh.</span>
+                                    <span class="lang-en">Acquire the official Microsoft Word manuscript guidelines.</span>
+                                </p>
+                            </div>
+
+                            <!-- Steps 2 -->
+                            <div class="relative">
+                                <div class="absolute -left-[23px] top-1.5 h-3.5 w-3.5 rounded-full bg-brand-500 border-4 border-white"></div>
+                                <p class="text-xs text-slate-400 font-bold">
+                                    <span class="lang-id">LANGKAH 2</span>
+                                    <span class="lang-en">STEP 2</span>
+                                </p>
+                                <h4 class="font-bold text-slate-800 text-sm sm:text-base mt-0.5">
+                                    <span class="lang-id">Penulisan Naskah</span>
+                                    <span class="lang-en">Manuscript Drafting</span>
+                                </h4>
+                                <p class="text-slate-500 text-xs mt-1">
+                                    <span class="lang-id">Sesuaikan penelitian Anda mengikuti standar panduan penulisan ilmiah.</span>
+                                    <span class="lang-en">Prepare your paper draft matching the editorial specifications.</span>
+                                </p>
+                            </div>
+
+                            <!-- Steps 3 -->
+                            <div class="relative">
+                                <div class="absolute -left-[23px] top-1.5 h-3.5 w-3.5 rounded-full bg-emerald-500 border-4 border-white animate-pulse"></div>
+                                <p class="text-rose-500 text-xs font-bold">
+                                    <span class="lang-id">BATAS AKHIR (DEADLINE)</span>
+                                    <span class="lang-en">FINAL DEADLINE</span>
+                                </p>
+                                <h4 class="font-extrabold text-rose-600 text-sm sm:text-base mt-0.5">
+                                    <span class="lang-id">Pendaftaran & Submit Paper</span>
+                                    <span class="lang-en">Registration & Paper Upload</span>
+                                </h4>
+                                <p class="text-slate-700 text-xs font-semibold mt-1">
+                                    <span class="lang-id">Batas akhir: 31 Juli 2026</span>
+                                    <span class="lang-en">Deadline: July 31, 2026</span>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-4 bg-emerald-50 border border-emerald-100 rounded-xl">
+                        <p class="text-slate-600 text-xs leading-relaxed text-center font-medium">
+                            <span class="lang-id">*Setiap pemakalah wajib melunasi biaya pendaftaran sebelum mengunggah naskah lengkap melalui formulir resmi.</span>
+                            <span class="lang-en">*Each presenter must complete the registration fee payment before uploading their full paper via the submission form.</span>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Fees & Information Section -->
+    <section class="py-20 bg-slate-50 border-t border-slate-200/50" id="pricing">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-500 font-bold text-sm uppercase tracking-wider px-3 py-1 bg-brand-50 rounded-full">
+                    <span class="lang-id">Investasi Akademik</span>
+                    <span class="lang-en">Academic Investment</span>
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+                    <span class="lang-id">Biaya Pendaftaran</span>
+                    <span class="lang-en">Registration Fees</span>
+                </h2>
+                <div class="h-1 w-20 bg-brand-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-500 mt-4 text-base sm:text-lg">
+                    <span class="lang-id">Biaya partisipasi terjangkau untuk menunjang penyebarluasan keilmuan bimbingan dan konseling.</span>
+                    <span class="lang-en">Affordable contribution fees supporting global sharing of guidance & counseling fields.</span>
+                </p>
+            </div>
+
+            <!-- Two Column Pricing cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                
+                <!-- UAD Card -->
+                <div class="bg-white border-2 border-brand-100 hover:border-brand-500 rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="bg-brand-50 text-brand-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                                <span class="lang-id">Sivitas Akademika UAD</span>
+                                <span class="lang-en">UAD Academics</span>
+                            </span>
+                            <span class="text-brand-500 text-2xl"><i class="fa-solid fa-graduation-cap"></i></span>
+                        </div>
+                        
+                        <h3 class="font-heading font-extrabold text-slate-900 text-xl">Sivitas Akademika UAD</h3>
+                        <p class="text-slate-400 text-sm mt-1">
+                            <span class="lang-id">Khusus bagi Dosen, Mahasiswa, dan Staf internal Universitas Ahmad Dahlan.</span>
+                            <span class="lang-en">Exclusively for Lecturers, Students, and Staff of Universitas Ahmad Dahlan.</span>
+                        </p>
+                        
+                        <!-- IDR pricing update -->
+                        <div class="my-8">
+                            <span class="text-slate-400 text-sm font-medium">
+                                <span class="lang-id">Biaya Investasi</span>
+                                <span class="lang-en">Investment Fee</span>
+                            </span>
+                            <div class="flex items-baseline mt-1">
+                                <span class="text-slate-800 text-2xl font-extrabold mr-1">IDR</span>
+                                <span class="text-slate-950 text-5xl font-black font-heading tracking-tight">
+                                    <span class="lang-id">25.000</span>
+                                    <span class="lang-en">25,000</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Inclusions -->
+                        <ul class="space-y-3.5 text-slate-600 text-sm border-t border-slate-100 pt-6">
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Akses Seminar secara Luring (Amphitarium UAD)</span>
+                                    <span class="lang-en">Onsite Seminar Admission (Amphitarium UAD)</span>
+                                </span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Sertifikat Internasional Elektronik (e-Certificate)</span>
+                                    <span class="lang-en">Electronic International Certificate (e-Certificate)</span>
+                                </span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Hak Pengajuan Publikasi Prosiding</span>
+                                    <span class="lang-en">Proceeding Publication Submission Rights</span>
+                                </span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Seminar Kit & Konsumsi Pendukung (Luring)</span>
+                                    <span class="lang-en">Physical Seminar Kit & Catering (Onsite)</span>
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8">
+                        <a href="https://bit.ly/seminarinsigc2026" target="_blank" class="block w-full text-center bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 rounded-xl shadow-md transition duration-200">
+                            <span class="lang-id">Daftar Jalur UAD</span>
+                            <span class="lang-en">Register via UAD Route</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Non-UAD Card -->
+                <div class="bg-white border-2 border-teal-100 hover:border-teal-500 rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="bg-teal-50 text-teal-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                                <span class="lang-id">Umum / Luar Kampus</span>
+                                <span class="lang-en">General / External</span>
+                            </span>
+                            <span class="text-teal-500 text-2xl"><i class="fa-solid fa-users"></i></span>
+                        </div>
+                        
+                        <h3 class="font-heading font-extrabold text-slate-900 text-xl">Peserta Non-UAD</h3>
+                        <p class="text-slate-400 text-sm mt-1">
+                            <span class="lang-id">Terbuka untuk praktisi, guru BK, akademisi umum, dan masyarakat luas.</span>
+                            <span class="lang-en">Open for school counselors, external academicians, and the public.</span>
+                        </p>
+                        
+                        <!-- IDR pricing update -->
+                        <div class="my-8">
+                            <span class="text-slate-400 text-sm font-medium">
+                                <span class="lang-id">Biaya Investasi</span>
+                                <span class="lang-en">Investment Fee</span>
+                            </span>
+                            <div class="flex items-baseline mt-1">
+                                <span class="text-slate-800 text-2xl font-extrabold mr-1">IDR</span>
+                                <span class="text-slate-950 text-5xl font-black font-heading tracking-tight">
+                                    <span class="lang-id">30.000</span>
+                                    <span class="lang-en">30,000</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Inclusions -->
+                        <ul class="space-y-3.5 text-slate-600 text-sm border-t border-slate-100 pt-6">
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Akses Seminar Interaktif melalui Zoom Meeting</span>
+                                    <span class="lang-en">Interactive Virtual Seminar Access via Zoom</span>
+                                </span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Sertifikat Internasional Elektronik (e-Certificate)</span>
+                                    <span class="lang-en">Electronic International Certificate (e-Certificate)</span>
+                                </span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Hak Pengajuan Publikasi Prosiding</span>
+                                    <span class="lang-en">Proceeding Publication Submission Rights</span>
+                                </span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fa-solid fa-check text-emerald-500"></i>
+                                <span>
+                                    <span class="lang-id">Materi digital lengkap dari narasumber dunia</span>
+                                    <span class="lang-en">Digital proceedings & files from global experts</span>
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8">
+                        <a href="https://bit.ly/seminarinsigc2026" target="_blank" class="block w-full text-center bg-teal-500 hover:bg-teal-600 text-white font-bold py-4 rounded-xl shadow-md transition duration-200">
+                            <span class="lang-id">Daftar Jalur Non-UAD</span>
+                            <span class="lang-en">Register via Non-UAD Route</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- WhatsApp Information Contact Card -->
+            <div class="max-w-3xl mx-auto mt-16 bg-gradient-to-r from-teal-500 to-brand-600 rounded-3xl p-6 sm:p-10 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-2 text-center md:text-left">
+                    <span class="bg-white/20 text-white border border-white/10 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">
+                        <span class="lang-id">Hubungi Panitia</span>
+                        <span class="lang-en">Contact Desk</span>
+                    </span>
+                    <h3 class="font-heading font-extrabold text-xl sm:text-2xl mt-1">
+                        <span class="lang-id">Butuh Bantuan Pendaftaran?</span>
+                        <span class="lang-en">Need Assistance to Register?</span>
+                    </h3>
+                    <p class="text-slate-200 text-sm max-w-md">
+                        <span class="lang-id">Ada pertanyaan mengenai alur pembayaran, draf naskah, atau kendala lainnya? Admin WhatsApp kami siap melayani Anda.</span>
+                        <span class="lang-en">Have issues regarding the payment gateway, manuscript guidelines, or others? Our admin chat is happy to assist.</span>
+                    </p>
+                </div>
+                <div class="text-center md:text-right shrink-0">
+                    <a href="https://wa.me/6285190948900?text=Halo%20Panitia%20INSIGC%202026,%20saya%20ingin%20bertanya%20tentang%20seminar%20bimbingan%20dan%20konseling..." target="_blank" class="inline-flex items-center justify-center px-6 py-4 bg-white text-emerald-600 hover:bg-emerald-50 font-extrabold rounded-2xl shadow-lg transition duration-200 whitespace-nowrap text-base">
+                        <i class="fa-brands fa-whatsapp text-2xl mr-2 text-emerald-500"></i>
+                        <span class="lang-id">Hubungi via WhatsApp</span>
+                        <span class="lang-en">Connect via WhatsApp</span>
+                    </a>
+                    <p class="text-[11px] text-center text-slate-100 mt-2 italic">*Hanya melayani pesan tertulis (Chat Only)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-brand-950 text-white py-12 border-t border-brand-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-10 border-b border-white/10">
+                
+                <!-- Brand Info: Removed ISFEC and kept only UAD -->
+                <div class="md:col-span-6 space-y-4 text-center md:text-left">
+                    <div class="flex items-center justify-center md:justify-start space-x-3">
+                        <img src="https://lh3.googleusercontent.com/d/1bACryE-DIejguoEnAff3Ni98lQoUvzfS" alt="Logo UAD" class="h-10 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/100x100/071d31/ffffff?text=UAD'">
+                    </div>
+                    <h3 class="font-heading font-extrabold text-base tracking-wider text-accent-gold">INSIGC 2026</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm max-w-md">
+                        <span class="lang-id">Seminar Internasional Tahunan ke-2 Bimbingan dan Konseling Universitas Ahmad Dahlan demi mendukung kemajuan metodologi bimbingan belajar, sosial, dan karir masa depan.</span>
+                        <span class="lang-en">The 2nd Annual International Seminar on Guidance and Counseling of Universitas Ahmad Dahlan to support the advancement of educational, social, and vocational counseling.</span>
+                    </p>
+                </div>
+
+                <!-- Navigation Quick links -->
+                <div class="md:col-span-6 flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4 text-sm text-slate-300">
+                    <a href="#about" class="hover:text-white transition">
+                        <span class="lang-id">Tentang</span>
+                        <span class="lang-en">About</span>
+                    </a>
+                    <a href="#speakers" class="hover:text-white transition">
+                        <span class="lang-id">Narasumber</span>
+                        <span class="lang-en">Speakers</span>
+                    </a>
+                    <a href="#schedule" class="hover:text-white transition">
+                        <span class="lang-id">Pelaksanaan</span>
+                        <span class="lang-en">Venue</span>
+                    </a>
+                    <a href="#publication" class="hover:text-white transition">
+                        <span class="lang-id">Publikasi</span>
+                        <span class="lang-en">Publications</span>
+                    </a>
+                    <a href="#pricing" class="hover:text-white transition">
+                        <span class="lang-id">Biaya</span>
+                        <span class="lang-en">Fees</span>
+                    </a>
+                    <a href="https://bit.ly/seminarinsigc2026" class="text-accent-gold hover:underline transition">
+                        <span class="lang-id">Pendaftaran</span>
+                        <span class="lang-en">Register</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Bottom Credits -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <div class="text-center sm:text-left space-y-1">
+                    <p>&copy; 2026 Universitas Ahmad Dahlan. All Rights Reserved.</p>
+                    <p>Program Studi Bimbingan dan Konseling, Universitas Ahmad Dahlan, Indonesia.</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram text-lg"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-youtube text-lg"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook text-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts for interactivity (Language switch, Menu & Countdown) -->
+    <script>
+        // Language Toggle System
+        function setLanguage(lang) {
+            const body = document.body;
+            const btnIdDesktop = document.getElementById('lang-id-btn');
+            const btnEnDesktop = document.getElementById('lang-en-btn');
+            const btnIdMobile = document.getElementById('lang-id-btn-mob');
+            const btnEnMobile = document.getElementById('lang-en-btn-mob');
+            
+            if (lang === 'en') {
+                body.classList.add('lang-active-en');
+                // Update Desktop UI switcher
+                btnEnDesktop.className = 'px-3 py-1.5 text-[11px] font-bold rounded-full transition duration-150 bg-brand-500 text-white shadow-sm';
+                btnIdDesktop.className = 'px-3 py-1.5 text-[11px] font-bold rounded-full transition duration-150 text-slate-600 hover:text-brand-500';
+                // Update Mobile UI switcher
+                btnEnMobile.className = 'px-2 py-1 text-[10px] font-bold rounded-full transition duration-150 bg-brand-500 text-white';
+                btnIdMobile.className = 'px-2 py-1 text-[10px] font-bold rounded-full transition duration-150 text-slate-600 hover:text-brand-500';
+            } else {
+                body.classList.remove('lang-active-en');
+                // Update Desktop UI switcher
+                btnIdDesktop.className = 'px-3 py-1.5 text-[11px] font-bold rounded-full transition duration-150 bg-brand-500 text-white shadow-sm';
+                btnEnDesktop.className = 'px-3 py-1.5 text-[11px] font-bold rounded-full transition duration-150 text-slate-600 hover:text-brand-500';
+                // Update Mobile UI switcher
+                btnIdMobile.className = 'px-2 py-1 text-[10px] font-bold rounded-full transition duration-150 bg-brand-500 text-white';
+                btnEnMobile.className = 'px-2 py-1 text-[10px] font-bold rounded-full transition duration-150 text-slate-600 hover:text-brand-500';
+            }
+        }
+
+        // Interactive Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+
+        // Hide mobile menu on link click
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            });
+        });
+
+        // Interactive Header Scroll shadow effect
+        const mainNav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                mainNav.classList.add('shadow-md', 'border-slate-200/80');
+            } else {
+                mainNav.classList.remove('shadow-md', 'border-slate-200/80');
+            }
+        });
+
+        // Countdown Timer Logic targeting July 31, 2026 (Registration & Paper Submission Deadline)
+        const targetDate = new Date('July 31, 2026 23:59:59').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            // Elements references
+            const daysEl = document.getElementById('days');
+            const hoursEl = document.getElementById('hours');
+            const minutesEl = document.getElementById('minutes');
+            const secondsEl = document.getElementById('seconds');
+
+            if (difference > 0) {
+                // Time calculations
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+                // Update UI elements with padding zeros
+                daysEl.innerText = days.toString().padStart(2, '0');
+                hoursEl.innerText = hours.toString().padStart(2, '0');
+                minutesEl.innerText = minutes.toString().padStart(2, '0');
+                secondsEl.innerText = seconds.toString().padStart(2, '0');
+            } else {
+                // Deadline passed condition
+                daysEl.innerText = '00';
+                hoursEl.innerText = '00';
+                minutesEl.innerText = '00';
+                secondsEl.innerText = '00';
+            }
+        }
+
+        // Run countdown timer immediately on load and set intervals
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+</body>
+</html>
